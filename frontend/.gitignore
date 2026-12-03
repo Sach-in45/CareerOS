@@ -1,0 +1,32 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build files
+dist/
+build/
+.next/
+
+# Python dependencies and cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Log files
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
